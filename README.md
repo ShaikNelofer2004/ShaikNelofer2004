@@ -1,3 +1,5 @@
+# Shaik Nelofer
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Shaik%20Nelofer&fontSize=55&fontColor=ffffff&animation=blinking&fontAlignY=45&desc=AI%20Engineer%20%7C%20Full-Stack%20Builder%20%7C%20LLM%20Architect&descAlignY=68&descSize=18&descColor=FF6B6B" width="100%"/>
@@ -14,7 +16,7 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF0000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF0000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nelofer-shaik-483192324/)
 [![Gmail](https://img.shields.io/badge/Gmail-CC0000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neluashaik204@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-8B0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShaikNelofer2004)
 [![HumanInk](https://img.shields.io/badge/🖊️%20HumanInk-FF3333?style=for-the-badge)](https://github.com/ShaikNelofer2004/HumanInk)
@@ -39,58 +41,32 @@
 
 ## 🔴 About Me
 
-```python
-class ShaikNelofer:
-    def __init__(self):
-        self.role        = "AI Engineer + Full-Stack Builder"
-        self.university  = "SRM University AP — GPA 9.14 / 10.0"
-        self.research    = "Federated Learning for LLMs (privacy-preserving training)"
-        self.stack       = ["LangChain", "LangGraph", "RAG", "FastAPI", "React", "PyTorch"]
-        self.ai_tools    = ["Cursor", "Claude AI", "GitHub Copilot", "ChatGPT"]
-        self.superpower  = "Bridging AI intelligence with full-stack product delivery"
+As an **AI Engineer and Full-Stack Builder**, I specialize in architecting robust AI systems and delivering end-to-end product solutions. My academic background includes a B.Tech in Computer Science Engineering from SRM University AP, where I maintained a GPA of 9.14/10.0 and conducted research in Federated Learning for LLMs, focusing on privacy-preserving training.
 
-    def current_focus(self):
-        return [
-            "🤖 Multi-agent orchestration with LangGraph",
-            "🔬 Model fine-tuning with PyTorch + Ollama",
-            "⚡ Real-time AI pipelines with FastAPI",
-            "🌐 Full-stack AI apps — React + Node + LLMs",
-        ]
+My expertise lies in bridging advanced AI intelligence with practical full-stack product delivery. I am proficient in a diverse tech stack, including:
 
-    def philosophy(self):
-        return "If it doesn't ship, it doesn't count."
-```
+*   **AI/ML Frameworks:** LangChain, LangGraph, RAG, PyTorch
+*   **Web Development:** FastAPI, React, Node.js, Flask
+*   **Databases:** MongoDB, MySQL
+
+Currently, my focus areas include multi-agent orchestration with LangGraph, model fine-tuning with PyTorch and Ollama, building real-time AI pipelines with FastAPI, and developing full-stack AI applications using React, Node.js, and LLMs. My philosophy is simple: "If it doesn't ship, it doesn't count."
 
 ---
 
 ## 🔥 Projects
 
----
-
-<div align="center">
-
 ### 🖊️ [HumanInk](https://github.com/ShaikNelofer2004/HumanInk) — *AI Writing Refinement Platform*
-
-</div>
 
 > **The problem:** AI writes for everyone. It should write like *you.*
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                     HumanInk Pipeline                           │
-│                                                                 │
-│   User Input ──► [ PROFILER ] ──► [ DRAFTER ] ──► [ CRITIC ]   │
-│                       │                                ↓        │
-│                  Style Profile              [ REFINER + GATE ]  │
-│                                                        ↓        │
-│                                              Humanized Output   │
-└─────────────────────────────────────────────────────────────────┘
-```
+HumanInk is an AI-powered platform designed to refine written content, ensuring it aligns with an individual's unique style. It addresses the challenge of generic AI-generated text by enabling personalized writing refinement.
 
-- 🧠 **Draft → Critique → Refine** agentic pipeline — iterates until quality gates pass
-- ⚙️ Built with **Python, FastAPI, and LangGraph** for real-time NLP orchestration
-- 📊 **LLM-based semantic scoring** — automated coherence & readability evaluation
-- 🔌 Modular prompt engineering architecture — extensible per writing domain
+**Key Features:**
+
+*   **Agentic Pipeline:** Utilizes a Draft → Critique → Refine agentic pipeline that iterates until quality gates are met.
+*   **Technology Stack:** Built with Python, FastAPI, and LangGraph for real-time NLP orchestration.
+*   **Semantic Scoring:** Incorporates LLM-based semantic scoring for automated coherence and readability evaluation.
+*   **Modular Architecture:** Features a modular prompt engineering architecture, allowing extensibility across various writing domains.
 
 ![Python](https://img.shields.io/badge/Python-8B0000?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-CC0000?style=flat-square&logo=fastapi&logoColor=white)
@@ -100,52 +76,46 @@ class ShaikNelofer:
 
 ---
 
-<table>
-<tr>
-<td width="50%">
+### 🎓 [EduDiscover-AI](https://github.com/ShaikNelofer2004/EduDiscover-AI) — *Personalized Learning Discovery, Powered by LLMs*
 
-### 🎓 [EduDiscover-AI](https://github.com/ShaikNelofer2004/EduDiscover-AI)
-> *Personalized learning discovery, powered by LLMs*
+**Problem:** Students often spend excessive time searching for relevant learning resources.
+**Solution:** EduDiscover-AI is an LLM-driven platform that streamlines the discovery of personalized learning materials, ensuring students find exactly what they need.
 
-**Problem:** Students waste hours finding the right learning resource.
-**Solution:** LLM-driven platform that surfaces what you actually need.
+**Key Features:**
 
-- **LLM-based recommendation pipelines** — adapts to user intent
-- **Generative AI APIs** for intelligent content discovery
-- Scalable backend with **Python + Flask + FastAPI**
-- Built for real learners — not just a portfolio piece
+*   **LLM-based Recommendation Pipelines:** Adapts to user intent to provide highly relevant recommendations.
+*   **Generative AI APIs:** Leverages generative AI for intelligent content discovery.
+*   **Scalable Backend:** Developed with Python, Flask, and FastAPI.
+*   **Learner-Centric Design:** Built with a focus on real learners' needs, not just as a portfolio piece.
 
 ![Flask](https://img.shields.io/badge/Flask-8B0000?style=flat-square&logo=flask&logoColor=white)
 ![GenAI](https://img.shields.io/badge/Generative%20AI-CC0000?style=flat-square)
 ![LLM](https://img.shields.io/badge/LLM%20Workflows-FF3333?style=flat-square)
 
-</td>
-<td width="50%">
+---
 
 ### 📍 Smart Device Tracker @ Addwise
-> *Full-stack product shipped for real business use*
 
-**Problem:** Managing smart devices across locations was manual and error-prone.
-**Solution:** QR-based full-stack system for device onboarding + real-time tracking.
+**Problem:** Manual and error-prone management of smart devices across various locations.
+**Solution:** A QR-based full-stack system for efficient device onboarding and real-time tracking, deployed at Addwise Technologies.
 
-- **OTP + JWT + Bcrypt** — enterprise-grade auth & role-based access
-- **RESTful APIs + Leaflet.js** — real-time + historical location tracking on interactive maps
-- **QR-based onboarding** — scan-to-register device workflow
-- Production-deployed at Addwise Technologies
+**Key Features:**
+
+*   **Enterprise-Grade Authentication:** Implemented with OTP, JWT, and Bcrypt for secure, role-based access.
+*   **Real-time Tracking:** Utilizes RESTful APIs and Leaflet.js for real-time and historical location tracking on interactive maps.
+*   **QR-based Onboarding:** Simplifies device registration through a scan-to-register workflow.
+*   **Production Deployment:** Successfully deployed and utilized in a real business environment at Addwise Technologies.
 
 ![React](https://img.shields.io/badge/React-8B0000?style=flat-square&logo=react&logoColor=white)
 ![Node](https://img.shields.io/badge/Node.js-CC0000?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-FF3333?style=flat-square&logo=mongodb&logoColor=white)
-
-</td>
-</tr>
-</table>
 
 ---
 
 ## ⚡ Tech Arsenal
 
 ### 🧠 AI & LLM Stack
+
 ![LangChain](https://img.shields.io/badge/LangChain-8B0000?style=for-the-badge)
 ![LangGraph](https://img.shields.io/badge/LangGraph-CC0000?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-FF0000?style=for-the-badge)
@@ -154,6 +124,7 @@ class ShaikNelofer:
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF3333?style=for-the-badge)
 
 ### 💻 Languages & Frameworks
+
 ![Python](https://img.shields.io/badge/Python-8B0000?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-CC0000?style=for-the-badge&logo=javascript&logoColor=white)
 ![React](https://img.shields.io/badge/React-FF0000?style=for-the-badge&logo=react&logoColor=white)
@@ -162,12 +133,14 @@ class ShaikNelofer:
 ![Node.js](https://img.shields.io/badge/Node.js-FF3333?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ### 🗄️ Databases & APIs
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-8B0000?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-CC0000?style=for-the-badge&logo=mysql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-FF0000?style=for-the-badge)
 ![JWT](https://img.shields.io/badge/JWT%20Auth-8B0000?style=for-the-badge)
 
 ### 🤖 ML & Deep Learning
+
 ![PyTorch](https://img.shields.io/badge/PyTorch-CC0000?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF0000?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-8B0000?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -175,6 +148,7 @@ class ShaikNelofer:
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF3333?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 🛠️ AI Tools I Build With Daily
+
 ![Cursor](https://img.shields.io/badge/Cursor-8B0000?style=for-the-badge)
 ![Claude AI](https://img.shields.io/badge/Claude%20AI-CC0000?style=for-the-badge)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-FF0000?style=for-the-badge&logo=githubcopilot&logoColor=white)
@@ -201,42 +175,29 @@ class ShaikNelofer:
 
 ## 📅 Journey
 
-```
-2025.09 – 2025.11  │  🤖  Autonomous Agent Development @ Nava AI (NCMU Thailand)
-                   │  └─ Multi-agent LLM platform · LangGraph · Reasoning pipelines · Tool integration
-                   │
-2025.05 – 2025.07  │  🌐  MERN Stack Intern @ Addwise Technologies
-                   │  └─ Full-stack device tracker · QR onboarding · JWT auth · Leaflet.js maps
-                   │
-── Ongoing ──────  │  🖊️  HumanInk (Self-Initiated)
-                   │  └─ AI writing refinement · Draft→Critique→Refine · FastAPI · LangGraph
-                   │
-── Ongoing ──────  │  🎓  EduDiscover-AI (Self-Built)
-                   │  └─ LLM-powered learning discovery · GenAI APIs · Flask · RAG
-                   │
-2023.08 – Present  │  📚  B.Tech CSE @ SRM University AP
-                   │  └─ GPA 9.14 / 10.0 · Research: Federated Learning for LLMs
-```
+| Dates             | Role & Organization                               | Key Contributions                                                                                                |
+| :---------------- | :------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------- |
+| 2025.09 – 2025.11 | 🤖 Autonomous Agent Development @ Nava AI (NCMU Thailand) | Multi-agent LLM platform, LangGraph, Reasoning pipelines, Tool integration                                       |
+| 2025.05 – 2025.07 | 🌐 MERN Stack Intern @ Addwise Technologies         | Full-stack device tracker, QR onboarding, JWT auth, Leaflet.js maps                                              |
+| Ongoing           | 🖊️ HumanInk (Self-Initiated)                      | AI writing refinement, Draft→Critique→Refine agentic pipeline, FastAPI, LangGraph                                |
+| Ongoing           | 🎓 EduDiscover-AI (Self-Built)                    | LLM-powered learning discovery, Generative AI APIs, Flask, RAG                                                   |
+| 2023.08 – Present | 📚 B.Tech CSE @ SRM University AP                 | GPA 9.14 / 10.0, Research: Federated Learning for LLMs (privacy-preserving training)                             |
 
 ---
 
 ## 🔬 What Sets Me Apart
 
-<div align="center">
-
-| 🔴 AI-First | 🔴 Full-Stack | 🔴 Researcher |
-|:---:|:---:|:---:|
-| LangGraph · RAG · Fine-tuning | React · Node · FastAPI · MongoDB | Federated Learning for LLMs |
-| Multi-agent pipelines | End-to-end product delivery | Privacy-preserving distributed training |
-| Prompt engineering | MERN + AI integration | SRM University AP |
-
-</div>
+| 🔴 AI-First                       | 🔴 Full-Stack                      | 🔴 Researcher                                |
+| :-------------------------------- | :--------------------------------- | :------------------------------------------- |
+| LangGraph · RAG · Fine-tuning     | React · Node · FastAPI · MongoDB   | Federated Learning for LLMs                  |
+| Multi-agent pipelines             | End-to-end product delivery        | Privacy-preserving distributed training      |
+| Prompt engineering                | MERN + AI integration              | SRM University AP                            |
 
 ---
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=If%20it%20doesn't%20ship%2C%20it%20doesn't%20count.&author=Shaik%20Nelofer" />
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=If%20it%20doesn\'t%20ship%2C%20it%20doesn\'t%20count.&author=Shaik%20Nelofer" />
 
 <br/><br/>
 
